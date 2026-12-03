@@ -188,6 +188,45 @@
     }
 
     .lead { color: var(--text); margin: 0; max-width: 64ch; }
+    .lead.muted { color: var(--muted); }
+
+    /* Publication entries (al-folio style: venue badge + title / authors / venue / links) */
+    .pub {
+      display: grid;
+      grid-template-columns: 132px 1fr;
+      gap: 18px;
+      padding: 16px 0;
+    }
+    .pub + .pub { border-top: 1px dashed var(--border); }
+    .pub .venue {
+      align-self: start;
+      width: 84px;
+      margin-top: 3px;
+      padding: 2px 0;
+      border-radius: 4px;
+      background: var(--accent-deep);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-align: center;
+    }
+    .pub h3 { margin: 0 0 3px; font-size: 1.04rem; }
+    .pub .authors { color: var(--text); }
+    .pub .authors .me { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    .pub .venue-full { color: var(--muted); font-style: italic; }
+    .pub-links { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+    .pub-links a {
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--text);
+      border: 1px solid var(--text);
+      border-radius: 4px;
+      padding: 1px 10px;
+    }
+    .pub-links a:hover { color: var(--accent-deep); border-color: var(--accent-deep); text-decoration: none; }
 
     /* CV timeline entries */
     .entry {
@@ -265,4 +304,5 @@
       .tagline { margin-left: auto; margin-right: auto; }
       .entry { grid-template-columns: 1fr; gap: 4px; }
       .entry .when { padding-top: 0; }
+      .pub { grid-template-columns: 1fr; gap: 6px; }
     }
