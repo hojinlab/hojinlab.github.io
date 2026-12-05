@@ -39,7 +39,7 @@ a { color: inherit; }
 /* ---------- top bar ---------- */
 .bar { position: fixed; top: 0; left: 0; right: 0; z-index: 100; height: 56px;
   background: rgba(255,255,255,.86); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
-.bar .in { max-width: 900px; height: 100%; margin: 0 auto; padding: 0 20px;
+.bar .in { max-width: 1000px; height: 100%; margin: 0 auto; padding: 0 20px;
   display: flex; align-items: center; justify-content: space-between; }
 .bar .brand { font-weight: 700; font-size: 15px; letter-spacing: -.01em; text-decoration: none; }
 .bar .brand i { font-style: normal; color: var(--accent); }
@@ -52,7 +52,7 @@ a { color: inherit; }
 .track { position: relative; }
 .stage { position: sticky; top: 0; height: 100vh; overflow: hidden; animation: stageIn .7s ease both; }
 @keyframes stageIn { from { opacity: 0; } }
-.letter { position: absolute; left: 50%; top: 0; width: min(860px, calc(100% - 32px));
+.letter { position: absolute; left: 50%; top: 0; width: min(960px, calc(100% - 32px));
   transform: translate(-50%, 120vh); transform-origin: 50% 0; will-change: transform, opacity;
   background-color: #fff;
   background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
@@ -67,18 +67,18 @@ body.flow .stage { position: static; height: auto; overflow: visible; padding: 7
 body.flow .letter { position: relative; left: auto; margin: 0 auto 30px; transform: none !important; opacity: 1 !important; visibility: visible !important; }
 
 /* ---------- shared letter parts ---------- */
-.pad { display: flex; gap: 18px; font-size: 10.5px; letter-spacing: .08em; color: var(--deep); font-weight: 500; margin: -4px 0 14px; }
+.pad { display: flex; gap: 18px; font-size: 11.5px; letter-spacing: .08em; color: var(--deep); font-weight: 500; margin: -4px 0 14px; }
 .pad span { border-bottom: 1px solid var(--deep); padding: 0 4px 1px; }
 
 /* ---------- 001 postcard ---------- */
 .postcard .pc { display: grid; grid-template-columns: 1.3fr 1fr; }
-.postcard .msg { padding: 26px 30px; font-family: var(--serif); font-size: 15.5px; line-height: 1.75; border-right: 1px solid #B9E2E4; }
+.postcard .msg { padding: 32px 38px; font-family: var(--serif); font-size: 17.5px; line-height: 1.75; border-right: 1px solid #B9E2E4; }
 .postcard .msg p { margin: 0 0 10px; }
 .postcard .msg a { color: var(--deep); text-decoration: underline; text-decoration-color: rgba(10,124,130,.35); text-underline-offset: 3px; }
 .postcard .sal { font-weight: 600; }
 .postcard .close { margin: 16px 0 0 !important; }
-.postcard .sig { font-family: var(--hand); font-weight: 500; font-size: 32px; line-height: 1.15; }
-.postcard .side { position: relative; padding: 22px 26px; display: flex; flex-direction: column; }
+.postcard .sig { font-family: var(--hand); font-weight: 500; font-size: 38px; line-height: 1.15; }
+.postcard .side { position: relative; padding: 26px 30px; display: flex; flex-direction: column; }
 
 /* stamp: the photo inside a white scalloped (perforated) edge */
 .stamp { --r: 5px; align-self: flex-end; padding: calc(2 * var(--r));
@@ -86,36 +86,36 @@ body.flow .letter { position: relative; left: auto; margin: 0 auto 30px; transfo
     radial-gradient(var(--r), #0000 98%, #fff) round calc(-1.5 * var(--r)) calc(-1.5 * var(--r)) / calc(3 * var(--r)) calc(3 * var(--r)),
     linear-gradient(#fff 0 0) no-repeat 50% / calc(100% - 3 * var(--r)) calc(100% - 3 * var(--r));
   filter: drop-shadow(0 1px 2px rgba(0,0,0,.25)) drop-shadow(0 0 .6px rgba(0,0,0,.35)); }
-.stamp img { display: block; width: 150px; height: 200px; object-fit: cover; }
-.postcard .pm { position: absolute; top: 216px; right: 160px; border: 1.5px solid rgba(var(--postmark), .6); border-radius: 999px;
-  padding: 3px 10px; font-size: 10px; color: rgba(var(--postmark), .9); transform: rotate(-8deg); background: rgba(255,255,255,.75); white-space: nowrap; }
+.stamp img { display: block; width: 180px; height: 240px; object-fit: cover; }
+.postcard .pm { position: absolute; top: 260px; right: 194px; border: 1.5px solid rgba(var(--postmark), .6); border-radius: 999px;
+  padding: 3px 11px; font-size: 11px; color: rgba(var(--postmark), .9); transform: rotate(-8deg); background: rgba(255,255,255,.75); white-space: nowrap; }
 .postcard .adr { margin-top: 16px; }
 .postcard .adr:first-of-type { margin-top: auto; }
-.postcard .adr .k { font-size: 10.5px; letter-spacing: .1em; color: var(--deep); font-weight: 600; }
-.postcard .adr .v { border-bottom: 1px solid #DAD6CC; padding: 5px 0 6px; font-family: var(--hand); font-weight: 500; font-size: 22px; line-height: 1.2; }
+.postcard .adr .k { font-size: 11.5px; letter-spacing: .1em; color: var(--deep); font-weight: 600; }
+.postcard .adr .v { border-bottom: 1px solid #DAD6CC; padding: 5px 0 6px; font-family: var(--hand); font-weight: 500; font-size: 25px; line-height: 1.2; }
 
 /* ---------- 002/003 letter sheets ---------- */
-.sheet { padding: 26px 34px 22px; }
+.sheet { padding: 30px 40px 26px; }
 .sheet .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
   border-bottom: 1px solid var(--rule); padding-bottom: 12px; margin-bottom: 18px; }
 .sheet .top .pad { margin: 8px 0 0; }
-.sheet .to { margin: 0; font-family: var(--hand); font-weight: 500; font-size: 36px; line-height: 1.05; }
-.sheet .row { display: grid; grid-template-columns: 150px 1fr; gap: 18px; font-size: 14.5px; padding: 4px 0; }
-.sheet .w { color: var(--muted); font-size: 13px; padding-top: 2px; }
-.sheet .t { margin: 0; font-weight: 600; font-size: 15px; line-height: 1.45; }
-.sheet .org { color: var(--deep); font-weight: 500; font-size: 14px; }
-.sheet .sign { text-align: right; font-family: var(--hand); font-weight: 500; font-size: 26px; color: #333; margin-top: 12px; }
-.sheet .soon { margin: 0; font-family: var(--serif); font-size: 15.5px; line-height: 1.75; color: var(--muted); }
+.sheet .to { margin: 0; font-family: var(--hand); font-weight: 500; font-size: 42px; line-height: 1.05; }
+.sheet .row { display: grid; grid-template-columns: 170px 1fr; gap: 20px; font-size: 16px; padding: 4px 0; }
+.sheet .w { color: var(--muted); font-size: 14px; padding-top: 2px; }
+.sheet .t { margin: 0; font-weight: 600; font-size: 17px; line-height: 1.45; }
+.sheet .org { color: var(--deep); font-weight: 500; font-size: 15.5px; }
+.sheet .sign { text-align: right; font-family: var(--hand); font-weight: 500; font-size: 30px; color: #333; margin-top: 12px; }
+.sheet .soon { margin: 0; font-family: var(--serif); font-size: 17.5px; line-height: 1.75; color: var(--muted); }
 
 /* publication entry (al-folio style): venue badge over a thumbnail, then title / authors / venue / buttons */
-.pub { display: grid; grid-template-columns: 170px 1fr; gap: 20px; padding: 14px 0; border-bottom: 1px dashed #D5ECED; }
+.pub { display: grid; grid-template-columns: 190px 1fr; gap: 20px; padding: 14px 0; border-bottom: 1px dashed #D5ECED; }
 .pub .lft { display: flex; flex-direction: column; }
 .pub .venue { background: var(--deep); color: #fff; font-size: 10.5px; font-weight: 600; letter-spacing: .1em; text-align: center; padding: 2px 0; border-radius: 4px 4px 0 0; }
 .pub .thumb { border: 1px solid #DCE6E7; border-top: 0; border-radius: 0 0 4px 4px; overflow: hidden; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.06); }
 .pub .thumb img { display: block; width: 100%; height: auto; }
-.pub .au { font-size: 14px; margin-top: 3px; }
+.pub .au { font-size: 15px; margin-top: 3px; }
 .pub .au .me { text-decoration: underline; text-underline-offset: 3px; }
-.pub .vn { font-size: 13.5px; color: var(--muted); font-style: italic; margin-top: 1px; }
+.pub .vn { font-size: 14.5px; color: var(--muted); font-style: italic; margin-top: 1px; }
 .pub .btns { display: flex; gap: 8px; margin-top: 9px; }
 .pub .btns a { font-size: 10.5px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; text-decoration: none;
   border: 1px solid var(--text); border-radius: 4px; padding: 1px 10px; background: #fff; }
@@ -124,8 +124,10 @@ body.flow .letter { position: relative; left: auto; margin: 0 auto 30px; transfo
 /* ---------- narrow screens ---------- */
 @media (max-width: 700px) {
   .postcard .pc { grid-template-columns: 1fr; }
-  .postcard .msg { border-right: 0; border-bottom: 1px solid #B9E2E4; }
-  .postcard .adr:first-of-type { margin-top: 16px; }
+  /* stamp and address side first, then the message */
+  .postcard .side { order: -1; border-bottom: 1px solid #B9E2E4; }
+  .postcard .msg { border-right: 0; padding: 26px 24px; font-size: 17px; }
+  .postcard .adr:first-of-type { margin-top: 18px; }
   .sheet { padding: 22px 20px 18px; }
   .sheet .top { flex-direction: column; gap: 4px; }
   .sheet .row, .pub { grid-template-columns: 1fr; gap: 8px; }
