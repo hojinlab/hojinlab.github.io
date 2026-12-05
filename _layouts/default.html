@@ -6,21 +6,21 @@
   <title>{{ page.title | default: site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}" />
 
-  <!-- Pretendard: clean Latin + Korean coverage -->
+  <!-- Pretendard for the top bar and small labels; Caveat and EB Garamond are self-hosted in assets/fonts (SIL OFL 1.1) -->
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link
     rel="stylesheet"
     href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
   />
+  <link rel="preload" href="{{ '/assets/fonts/caveat-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="{{ '/assets/fonts/eb-garamond-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}" />
 </head>
 
-<body class="lang-en">
+<body class="flow">
   {% include header.html %}
 
   {{ content }}
-
-  {% include footer.html %}
 
   <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
 </body>

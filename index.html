@@ -1,144 +1,68 @@
 ---
 layout: default
 ---
-  <main class="wrap">
-    <!-- ===== Hero / profile ===== -->
-    <section class="hero" id="about" style="border-top: none;">
-      <div class="avatar">
-        <img id="avatarImg" alt="Hojin Kim (김호진)" />
-        <div class="avatar-fallback" id="avatarFallback" aria-hidden="true"></div>
-      </div>
-      <div class="hero-body">
-        <h1>
-          <span class="en">Hojin Kim</span><span class="ko">김호진</span>
-          <span class="sub"><span class="en">김호진</span><span class="ko">Hojin Kim</span></span>
-        </h1>
-        <p class="role">
-          <span class="en">Undergraduate Researcher</span><span class="ko">학부 연구생</span>
-        </p>
-        <p class="affil">
-          <span class="en">Kookmin University</span><span class="ko">국민대학교</span>
-          ·
-          <span class="en">School of Electrical Engineering</span><span class="ko">전자공학부</span>
-          <br />
-          <a href="https://arc.kookmin.ac.kr" target="_blank" rel="noopener"><span class="en">ARC Lab — Autonomous Robotics &amp; Control</span><span class="ko">자율로보틱스및제어 연구실 (ARC Lab)</span></a>
-        </p>
-        <p class="tagline">
-          <span class="en">My research interests lie in <span class="hl">physical AI and sim-to-real</span>,
-            with a focus on humanoid motion and robot manipulation.</span>
-          <span class="ko"><span class="hl">physical AI와 sim-to-real</span>에 관심을 두고,
-            휴머노이드 동작과 로봇 조작을 연구하고 있습니다.</span>
-        </p>
+  <!-- Three letter sheets. On wide screens main.js raises them one at a time (each stops slightly above centre
+       and holds before the next one rises; the previous sheet fades out). On narrow or short screens they stack. -->
+  <main class="track" id="track">
+    <h1 class="sr-only">Hojin Kim</h1>
+    <div class="stage">
 
-        <div class="socials">
-          <a class="icon-btn" href="https://github.com/hojinlab" target="_blank" rel="noopener" aria-label="GitHub">
-            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-          </a>
-          <a class="icon-btn" href="mailto:hojinkim@kookmin.ac.kr" aria-label="Email">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== About (disabled — merged into the hero intro; the About nav link now jumps to the hero #about. To restore this block, uncomment it and point the nav link to #about-section) =====
-    <section id="about-section">
-      <div class="section-title">
-        <h2><span class="en">About</span><span class="ko">소개</span></h2>
-      </div>
-      <p class="lead">
-        <span class="en">Undergraduate in the School of Electrical Engineering at Kookmin University,
-          researching <span class="hl">physical AI and sim-to-real</span> in the ARC Lab.</span>
-        <span class="ko">국민대학교 전자공학부 학부생으로, 자율로보틱스및제어(ARC) 연구실에서<br>
-          <span class="hl">physical AI와 sim-to-real</span>을 연구하고 있습니다.</span>
-      </p>
-    </section>
-    -->
-
-    <!-- ===== Education ===== -->
-    <section id="education">
-      <div class="section-title">
-        <h2><span class="en">Education</span><span class="ko">학력</span></h2>
-      </div>
-      <div class="entry">
-        <div class="when"><span class="en">Mar. 2021 – Present</span><span class="ko">2021.03 – 현재</span></div>
-        <div class="what">
-          <h3>
-            <span class="en">B.S., School of Electrical Engineering</span><span class="ko">전자공학부 학사과정</span>
-          </h3>
-          <div class="org">
-            <span class="en">Kookmin University · Semiconductor and Electronics</span>
-            <span class="ko">국민대학교 · 지능형반도체융합전자전공</span>
+      <!-- ===== 001 · Postcard (about) ===== -->
+      <article class="letter postcard" id="about">
+        <div class="pc">
+          <div class="msg">
+            <div class="pad"><span>DATE&nbsp; 2026.12.05.</span><span>NO.&nbsp; 001</span></div>
+            <p class="sal">Dear visitor,</p>
+            <p>I'm Hojin Kim, an undergraduate researcher in the <a href="https://arc.kookmin.ac.kr" target="_blank" rel="noopener">ARC Lab</a>
+              (Autonomous Robotics &amp; Control) at Kookmin University. My research interests lie in
+              <span class="hl">physical AI and sim-to-real</span>, with a focus on humanoid motion and robot manipulation.</p>
+            <p>My first papers are on the way. I'll tuck them into this letter as soon as they're out.</p>
+            <p class="close">Sincerely,</p>
+            <div class="sig">Hojin Kim</div>
+          </div>
+          <div class="side">
+            <div class="stamp"><img src="{{ '/assets/images/stamp.jpg' | relative_url }}" width="150" height="200" alt="Hojin in front of the Kookmin University mascot at night" /></div>
+            <div class="pm" aria-hidden="true">SEOUL · DEC 5, 2026</div>
+            <div class="adr"><div class="k">To.</div><div class="v">whoever is reading this</div></div>
+            <div class="adr"><div class="k">From.</div><div class="v">Hojin Kim · ARC Lab, Kookmin University</div></div>
           </div>
         </div>
-      </div>
-    </section>
+      </article>
 
-    <!-- ===== Experience (disabled — to restore, uncomment this block and the nav link above) ===== -->
-    <!--
-    <section id="experience">
-      <div class="section-title">
-        <h2><span class="en">Experience</span><span class="ko">경력</span></h2>
-      </div>
-      <div class="entry">
-        <div class="when"><span class="en">2026 – Present</span><span class="ko">2026 – 현재</span></div>
-        <div class="what">
-          <h3><span class="en">Undergraduate Researcher</span><span class="ko">학부 연구생</span></h3>
-          <div class="org">
-            <a href="https://sites.google.com/view/htseo" target="_blank" rel="noopener"><span class="en">ARC Lab, Kookmin University</span><span class="ko">자율로보틱스및제어 연구실, 국민대학교</span></a>
-          </div>
-          <p><span class="en">Advisor: Prof. Hyung-Tae Seo</span><span class="ko">지도교수: 서형태 교수</span></p>
-          <div class="tags">
-            <span class="tag">Physical AI</span>
-            <span class="tag">Sim-to-Real</span>
-            <span class="tag">Robotics</span>
+      <!-- ===== 002 · Education ===== -->
+      <article class="letter sheet" id="education">
+        <div class="top"><h2 class="to">To. Education</h2><div class="pad"><span>DATE&nbsp; 2026.12.05.</span><span>NO.&nbsp; 002</span></div></div>
+        <div class="row">
+          <div class="w">Mar. 2021 – Present</div>
+          <div>
+            <h3 class="t">B.S., School of Electrical Engineering</h3>
+            <div class="org">Kookmin University · Semiconductor and Electronics</div>
           </div>
         </div>
-      </div>
-    </section>
-    -->
+        <div class="sign">From. Hojin</div>
+      </article>
 
-    <!-- ===== Publications ===== -->
-    <section id="publications">
-      <div class="section-title">
-        <h2><span class="en">Publications</span><span class="ko">논문</span></h2>
-      </div>
-      <p class="lead muted">
-        <span class="en">Coming soon.</span><span class="ko">준비 중입니다.</span>
-      </p>
-      <!-- Entry template (al-folio style): copy one .pub per paper and remove the "Coming soon" line above.
-      <div class="pub">
-        <div class="venue">VENUE</div>
-        <div class="pub-body">
-          <h3>Paper title</h3>
-          <div class="authors"><span class="me">Hojin Kim</span>, Co-author, and Co-author</div>
-          <div class="venue-full">Conference or journal name, 2027</div>
-          <div class="pub-links"><a href="#">PDF</a><a href="#">Code</a><a href="#">Website</a></div>
+      <!-- ===== 003 · Publications ===== -->
+      <article class="letter sheet" id="publications">
+        <div class="top"><h2 class="to">To. Publications</h2><div class="pad"><span>DATE&nbsp; 2026.12.05.</span><span>NO.&nbsp; 003</span></div></div>
+        <p class="soon">Coming soon. My first papers will be enclosed here as soon as they're out.</p>
+        <!-- Entry template (al-folio style): copy one .pub per paper and remove the "Coming soon" line above.
+             Put the thumbnail in assets/images/pubs/ (about 4:3).
+        <div class="pub">
+          <div class="lft">
+            <div class="venue">VENUE</div>
+            <div class="thumb"><img src="{{ '/assets/images/pubs/paper.png' | relative_url }}" alt="" /></div>
+          </div>
+          <div>
+            <h3 class="t">Paper title</h3>
+            <div class="au"><span class="me">Hojin Kim</span>, Co-author, and Co-author</div>
+            <div class="vn">Conference or journal name, 2027</div>
+            <div class="btns"><a href="#">PDF</a><a href="#">Code</a><a href="#">Website</a></div>
+          </div>
         </div>
-      </div>
-      -->
-    </section>
+        -->
+        <div class="sign">From. Hojin</div>
+      </article>
 
-    <!-- ===== Links (disabled — links are in the hero profile; to restore, uncomment this block and the nav link above) ===== -->
-    <!--
-    <section id="links">
-      <div class="section-title">
-        <h2><span class="en">Links</span><span class="ko">링크</span></h2>
-      </div>
-      <div class="link-list">
-        <a class="link-row" href="https://github.com/hojinlab" target="_blank" rel="noopener">
-          <span class="glyph"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></span>
-          <span class="meta"><div class="k">GitHub</div><div class="v">github.com/hojinlab</div></span>
-        </a>
-        <a class="link-row" href="https://huggingface.co/hojinlab" target="_blank" rel="noopener">
-          <span class="glyph"><span class="hf" aria-hidden="true">🤗</span></span>
-          <span class="meta"><div class="k">Hugging Face</div><div class="v">huggingface.co/hojinlab</div></span>
-        </a>
-        <a class="link-row" href="mailto:hojinkim@kookmin.ac.kr">
-          <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
-          <span class="meta"><div class="k">Email</div><div class="v">hojinkim@kookmin.ac.kr</div></span>
-        </a>
-      </div>
-    </section>
-    -->
+    </div>
   </main>
