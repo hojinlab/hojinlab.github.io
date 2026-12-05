@@ -132,7 +132,9 @@ body.flow .letter { position: relative; left: auto; margin: 0 auto 30px; transfo
   .postcard .msg { border-right: 0; padding: 26px 24px; font-size: 17px; }
   .postcard .adr:first-of-type { margin-top: 18px; }
   .sheet { padding: 22px 20px 18px; }
-  .sheet .top { flex-direction: column; gap: 4px; }
+  /* stacked: DATE / NO first like a letterhead, then the "To." line (same order as the postcard) */
+  .sheet .top { flex-direction: column; gap: 10px; }
+  .sheet .top .pad { order: -1; margin: 0; }
   .sheet .row, .pub { grid-template-columns: 1fr; gap: 8px; }
   .pub .lft { max-width: 220px; }
   .bar .count { display: none; }
