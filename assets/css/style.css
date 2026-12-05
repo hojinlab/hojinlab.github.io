@@ -126,6 +126,9 @@ body.flow .letter { position: relative; left: auto; margin: 0 auto 30px; transfo
   .postcard .pc { grid-template-columns: 1fr; }
   /* stamp and address side first, then the message */
   .postcard .side { order: -1; border-bottom: 1px solid #B9E2E4; }
+  /* the side spans the full width here, so centre the stamp and let the postmark bite into its lower-left corner */
+  .stamp { align-self: center; }
+  .postcard .pm { top: 236px; right: auto; left: calc(50% - 158px); }
   .postcard .msg { border-right: 0; padding: 26px 24px; font-size: 17px; }
   .postcard .adr:first-of-type { margin-top: 18px; }
   .sheet { padding: 22px 20px 18px; }
