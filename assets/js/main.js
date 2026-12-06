@@ -7,6 +7,7 @@
 (function () {
   var L = Array.prototype.slice.call(document.querySelectorAll(".letter"));
   var N = L.length, track = document.getElementById("track"), counter = document.getElementById("count");
+  var cue = document.getElementById("cue");
   var BAR = 56, vh, H0, R, HOLD, stops = [];
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   function clamp(x) { return Math.max(0, Math.min(1, x)); }
@@ -23,16 +24,17 @@
   }
 
   function layout() {
-    if (reduce || window.innerWidth < 700) { setFlow(true); return; }
+    if (reduce || window.innerWidth < 700) { setFlow(true); updateCue(); return; }
     vh = window.innerHeight;
     // Sheets have the same width in both modes, so their heights can be read without switching modes.
     var hs = L.map(function (l) { return l.offsetHeight; });
-    if (hs.some(function (h) { return h > vh - BAR - 24; })) { setFlow(true); return; }
+    if (hs.some(function (h) { return h > vh - BAR - 24; })) { setFlow(true); updateCue(); return; }
     setFlow(false);
     H0 = 0.2 * vh; R = 0.8 * vh; HOLD = 0.55 * vh;
     stops = hs.map(function (h) { return Math.max(BAR + 16, (vh - h) / 2 - 0.07 * vh); });
     track.style.height = (H0 + (N - 1) * (R + HOLD) + vh) + "px";
     update();
+    updateCue();
   }
 
   function update() {
@@ -51,7 +53,15 @@
     if (counter) counter.textContent = "No. " + pad3(cur + 1) + " / " + pad3(N);
   }
 
-  window.addEventListener("scroll", update, { passive: true });
+  // Scroll cue (hidden on phones by CSS): on desktop and tablets the first screen shows only the
+  // postcard, so the cue says more follows. It goes for good once the reader starts scrolling.
+  // It only toggles a class on a fixed element, so it never changes the page layout.
+  function updateCue() {
+    if (!cue || cue.classList.contains("off")) return;
+    if (window.scrollY > 8 || document.documentElement.scrollHeight - window.innerHeight < 80) cue.classList.add("off");
+  }
+
+  window.addEventListener("scroll", function () { update(); updateCue(); }, { passive: true });
   var lastW = window.innerWidth, lastH = window.innerHeight;
   window.addEventListener("resize", function () {
     // Phones: ignore height-only changes (URL bar) and stay in the plain stack.

@@ -123,6 +123,14 @@ body.flow .letter { position: relative; left: auto; margin: 0 auto 30px; transfo
   border: 1px solid var(--text); border-radius: 4px; padding: 1px 10px; background: #fff; }
 .pub .btns a:hover { border-color: var(--deep); color: var(--deep); }
 
+/* ---------- scroll cue ---------- */
+.cue { position: fixed; left: 0; right: 0; bottom: 0; z-index: 90; display: flex; flex-direction: column; align-items: center;
+  padding: 0 0 12px; color: #5F5F5F; font-size: 11px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase;
+  white-space: nowrap; pointer-events: none; transition: opacity .6s ease, visibility .6s; }
+.cue > * { animation: cue-blink 2.8s ease-in-out infinite; }
+.cue.off { opacity: 0; visibility: hidden; }
+@keyframes cue-blink { 0%, 100% { opacity: .25; } 50% { opacity: .9; } }
+
 /* ---------- narrow screens ---------- */
 @media (max-width: 700px) {
   .postcard .pc { grid-template-columns: 1fr; }
@@ -140,8 +148,11 @@ body.flow .letter { position: relative; left: auto; margin: 0 auto 30px; transfo
   .sheet .row, .pub { grid-template-columns: 1fr; gap: 8px; }
   .pub .lft { max-width: 220px; }
   .bar .count { display: none; }
+  /* phones already read as a scrolling page, so no cue */
+  .cue { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .stage { animation: none; }
+  .cue > * { animation: none; opacity: .7; }
 }
