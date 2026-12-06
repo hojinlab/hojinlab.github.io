@@ -67,7 +67,9 @@ body.flow .stage { position: static; height: auto; overflow: visible; padding: 7
 body.flow .letter { position: relative; left: auto; margin: 0 auto 30px; transform: none !important; opacity: 1 !important; visibility: visible !important; }
 
 /* ---------- shared letter parts ---------- */
-.pad { display: flex; gap: 18px; font-size: 11.5px; letter-spacing: .08em; color: var(--deep); font-weight: 500; margin: -4px 0 14px; }
+/* printed letterhead fields: the letter's serif on every sheet, lining figures so the date sits level */
+.pad { display: flex; gap: 18px; font-family: var(--serif); font-size: 13px; letter-spacing: .1em; font-variant-numeric: lining-nums tabular-nums;
+  color: var(--deep); font-weight: 500; margin: -4px 0 14px; }
 .pad span { border-bottom: 1px solid var(--deep); padding: 0 4px 1px; }
 
 /* ---------- 001 postcard ---------- */
